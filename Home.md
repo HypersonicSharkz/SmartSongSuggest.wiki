@@ -11,7 +11,7 @@ We had a minor bug creating the related folders in our first release, this has b
 If you have played a lot of ranked songs they need to be downloaded first for the mod to know how you have performed. This is only a onetime thing as your plays are cached by the tool, and only songs you have improved needs rechecking. This should mostly be only like 1 lookup as 100 songs are checked per lookup. The progress bar is currently not showing this. The green bar should start moving as soon it is done.
 
 **The suggested songs are dropping rapidly in quality/The mod is now suggesting way to hard songs**  
-There is only so many ranked songs, so if you have improved most of the best matches the mod starts searching both harder and easier songs, and easier songs are those you likely already played. So the majority of new suggestions will likely end up being to hard. Banning these songs for a longer period can help keeping the list relevant.
+There is only so many ranked songs, so if you have improved most of the best matches the mod starts searching both harder and easier songs, and easier songs are those you likely already played. So the majority of new suggestions will likely end up being to hard. Banning these songs for a temporary period can help keeping the list clear until they are at a relevant difficulty.
 
 **I tried using Liked songs settings and suddenly all suggestions are way to easy**  
 The mod suggests songs that others have in their top 20 plays so the suggested songs will likely be at an equal difficulty level with the ones you liked.
