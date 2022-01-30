@@ -1,17 +1,17 @@
 First Release via GIT is out. We hope you will enjoy the mod. :)
 
 Known Issues:  
-**Buttons for Like/Ban are missing under the Songs page**
+**Buttons for Like/Ban are missing under the Songs page**  
 The mod require that SongDetailsCache is installed. It can be found under the ModAssistant in the Libraries section
 
-**Game softlocks and crashes when I try and generate my first set of songs**
+**Game softlocks and crashes when I try and generate my first set of songs**  
 We had a minor bug creating the related folders in our first release, this has been fixed, so redownload the mod and it should work.
 
-**It takes a long time before the green bar moves on my first song generation**
+**It takes a long time before the green bar moves on my first song generation**  
 If you have played a lot of ranked songs they need to be downloaded first for the mod to know how you have performed. This is only a onetime thing as your plays are cached by the tool, and only songs you have improved needs rechecking. This should mostly be only like 1 lookup as 100 songs are checked per lookup. The progress bar is currently not showing this. The green bar should start moving as soon it is done.
 
-**The suggested songs are dropping rapidly in quality/The mod is now suggesting way to hard songs**
+**The suggested songs are dropping rapidly in quality/The mod is now suggesting way to hard songs**  
 There is only so many ranked songs, so if you have improved most of the best matches the mod starts searching both harder and easier songs, and easier songs are those you likely already played. So the majority of new suggestions will likely end up being to hard. I suggest banning those for a longer period of time.
 
-**I tried using Liked songs settings and suddenly all suggestions are way to easy**
+**I tried using Liked songs settings and suddenly all suggestions are way to easy**  
 The mod suggests songs that others have in their top 20 plays so the suggested songs will likely be at an equal difficulty level with the ones you liked.
