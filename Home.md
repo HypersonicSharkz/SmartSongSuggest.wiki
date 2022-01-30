@@ -1,6 +1,6 @@
 First Release via GIT is out. We hope you will enjoy the mod. :)
 
-Known Issues:
+Known Issues:  
 **Buttons for Like/Ban are missing under the Songs page**
 The mod require that SongDetailsCache is installed. It can be found under the ModAssistant in the Libraries section
 
