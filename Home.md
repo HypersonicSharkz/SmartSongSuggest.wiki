@@ -5,7 +5,7 @@ Known Issues:
 The mod require that SongDetailsCache is installed. It can be found under the ModAssistant in the Libraries section
 
 **Game softlocks and crashes when I try and generate my first set of songs**
-We had a minor bug creating the related folders in our first release, this has been fixed, so redownload the mod and it should work well.
+We had a minor bug creating the related folders in our first release, this has been fixed, so redownload the mod and it should work.
 
 **It takes a long time before the green bar moves on my first song generation**
 If you have played a lot of ranked songs they need to be downloaded first for the mod to know how you have performed. This is only a onetime thing as your plays are cached by the tool, and only songs you have improved needs rechecking. This should mostly be only like 1 lookup as 100 songs are checked per lookup. The progress bar is currently not showing this. The green bar should start moving as soon it is done.
