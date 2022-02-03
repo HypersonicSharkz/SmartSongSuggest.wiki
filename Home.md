@@ -3,7 +3,7 @@ We hope you will enjoy the mod. :)
 **So what is this MOD?**
 Song Suggest is a tool to help give you a playlist with 50 recommendations for relevant ranked songs based on previous played ranked songs. It has options for removing suggestions on disliked songs, or keep those songs slightly too hard from being suggested for a shorter period. It can also generate another playlist of your 100 oldest songs under a certain accuracy, to make it easier getting your overall ranked accuracy up.
 
-**FAQ:**
+**FAQ:**  
 **Buttons for Like/Ban are missing under the Songs page**  
 The mod require that SongDetailsCache is installed. It can be found under the ModAssistant in the Libraries section
 
