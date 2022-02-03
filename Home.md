@@ -13,5 +13,5 @@ If you have played a lot of ranked songs they need to be downloaded first for th
 **The suggested songs are dropping rapidly in quality/The mod is now suggesting way too hard songs**  
 There is only so many ranked songs, so if you have improved most of the best matches, the mod starts searching both harder and easier songs, and easier songs are those you likely already played. So the majority of new suggestions will likely end up being too hard. Banning these songs for a temporary period can help keeping the list clear, until they are at a relevant difficulty.
 
-**I tried using Liked songs settings, and suddenly all suggestions are way to easy**  
+**I tried using Liked songs settings, and suddenly all suggestions are way too easy**  
 The mod suggests songs from players top 20 players where they also have one of your Liked songs. So the suggested songs will likely be at an equal difficulty level with the ones you Liked.
