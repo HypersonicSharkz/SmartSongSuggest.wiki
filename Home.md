@@ -16,5 +16,5 @@ There is only so many ranked songs, so if you have improved most of the best mat
 **I tried using Liked songs settings, and suddenly all suggestions are way too easy**  
 The mod suggests the top 20 song plays on players who have one of your Liked songs in their top 20. So the suggested songs will likely be at an equal difficulty level with the ones you Liked.
 
-**I have feedback to/issues with the Mod**  
+**I have feedback to/found a bug in the Mod**  
 Feel free to contact Taoh on Discord: Taoh#6132
