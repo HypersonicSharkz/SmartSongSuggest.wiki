@@ -16,5 +16,16 @@ There is only so many ranked songs, so if you have improved most of the best mat
 **I tried using Liked songs settings, and suddenly all suggestions are way too easy**  
 The mod suggests the top 20 song plays on players who have one of your Liked songs in their top 20. So the suggested songs will likely be at an equal difficulty level with the ones you Liked.
 
+**I helped test the Mod and is still using the TaohSongSuggest.dll, how do I upgrade**
+Most data should be recreated, only data that you should consider moving are the Liked/Banned files. If you do not want to save these skip step 3->6.
+
+1) Delete the TaohSongSuggest.dll in the Plugins Folder
+2) Place new SmartSongSuggest.dll in the Plugins Folder
+3) Start Game
+4) Exit Game
+5) Open the UserData/TaohSongSuggest/ folder and copy the "Liked Songs.json" and "Banned Songs.json"
+6) Paste those files in the UserData/SmartSongSuggest/ folder
+7) In the UserData Folder, delete the TaohSongSuggest Folder and the TaohSongSuggest.json
+
 **I have feedback to the mod / I found a bug in the Mod**  
 Feel free to contact Taoh on Discord: Taoh#6132
