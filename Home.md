@@ -16,6 +16,9 @@ There is only so many ranked songs, so if you have improved most of the best mat
 **I tried using Liked songs settings, and suddenly all suggestions are way too easy**  
 The mod suggests the top 20 song plays on players who have one of your Liked songs in their top 20. So the suggested songs will likely be at an equal difficulty level with the ones you Liked.
 
+**I hit Suggest Songs/100 Oldest, how do I get the playlist?**  
+The purple text in lower left corner should say "ready" once the list has been generated, and until it is ready letting you know what is being done. Once the list is ready, you can find the playlists under your normal playlists. The playlists are auto-refreshed at each generation, so you only need to download the songs you did not already have.
+
 **I helped test the Mod and is still using the TaohSongSuggest.dll, how do I upgrade**
 Most data should be recreated, only data that you should consider moving are the Liked/Banned files. If you do not want to save these skip step 3->6.
 
