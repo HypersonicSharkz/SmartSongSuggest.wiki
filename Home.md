@@ -30,5 +30,5 @@ Most data should be recreated, only data that you should consider moving are the
 6) Paste those files in the UserData/SmartSongSuggest/ folder
 7) In the UserData Folder, delete the TaohSongSuggest Folder and the TaohSongSuggest.json
 
-**I have feedback to the mod / I found a bug in the Mod**  
+**I have feedback to the mod/I found a bug in the Mod**  
 Feel free to contact Taoh on Discord: Taoh#6132
