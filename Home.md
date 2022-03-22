@@ -1,5 +1,8 @@
 We hope you will enjoy the mod. :)
 
+**PP2.9 Hit, how do I get the mod working with it?**
+The mod should update the data file automatic when available. Unless your top 50 changed drastic it should just keep working with suggestions. If you want to reset your profile just in case, it can be found under the \Beat Saber\UserData\SmartSongSuggest\Players folder, and be in a file named with your userID.json. Just delete this file, and the mod should make a new updated at next song generation.
+
 **So what is this MOD?**  
 Song Suggest is a tool to help give you a playlist with 50 recommendations for relevant ranked songs based on previous played ranked songs. It has options for removing suggestions on disliked songs, or keep those songs slightly too hard from being suggested for a shorter period. It can also generate another playlist of your 100 oldest songs under a certain accuracy, to make it easier getting your overall ranked accuracy up.
 
@@ -18,17 +21,6 @@ The mod suggests the top 20 song plays on players who have one of your Liked son
 
 **I hit Suggest Songs/100 Oldest, how do I get the playlist?**  
 The purple text in lower left corner should say "ready" once the list has been generated, and until it is ready letting you know what is being done. Once the list is ready, you can find the playlists under your normal playlists. The playlists are auto-refreshed at each generation, so you only need to download the songs you did not already have.
-
-**I helped test the Mod and is still using the TaohSongSuggest.dll, how do I upgrade**  
-Most data should be recreated, only data that you should consider moving are the Liked/Banned files. If you do not want to save these skip step 3->6.
-
-1) Delete the TaohSongSuggest.dll in the Plugins Folder
-2) Place new SmartSongSuggest.dll in the Plugins Folder
-3) Start Game
-4) Exit Game
-5) Open the UserData/TaohSongSuggest/ folder and copy the "Liked Songs.json" and "Banned Songs.json"
-6) Paste those files in the UserData/SmartSongSuggest/ folder
-7) In the UserData Folder, delete the TaohSongSuggest Folder and the TaohSongSuggest.json
 
 **I have feedback to the mod/I found a bug in the Mod**  
 Feel free to contact Taoh on Discord: Taoh#6132
