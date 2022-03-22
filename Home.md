@@ -1,6 +1,6 @@
 We hope you will enjoy the mod. :)
 
-**PP2.9 Hit, how do I get the mod working with it?**
+**PP2.9 Hit, how do I get the mod working with it?**  
 The mod should update the data file automatic when available. Unless your top 50 changed drastic it should just keep working with suggestions. If you want to reset your profile just in case, it can be found under the \Beat Saber\UserData\SmartSongSuggest\Players folder, and be in a file named with your userID.json. Just delete this file, and the mod should make a new updated at next song generation.
 
 **So what is this MOD?**  
