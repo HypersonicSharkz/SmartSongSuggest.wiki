@@ -1,7 +1,7 @@
 We hope you will enjoy the mod. :)
 
 **PP2.9 Hit, how do I get the mod working with it?**  
-The mod should update the data file automatic when available. Unless your top 50 changed drastic it should just keep working with suggestions. If you want to reset your profile just in case, it can be found under the \Beat Saber\UserData\SmartSongSuggest\Players folder, and be in a file named with your userID.json. Just delete this file, and the mod should make a new updated at next song generation.
+The mod should update the data file automatic when available (Still downloading data). You will still need to clear your personal scores cache file, it can be found under the \Beat Saber\UserData\SmartSongSuggest\Players folder, and be in a file named with your userID.json. (e.g. "76561197993806676.json") Just delete this file, and the mod should reload that data.
 
 **So what is this MOD?**  
 Song Suggest is a tool to help give you a playlist with 50 recommendations for relevant ranked songs based on previous played ranked songs. It has options for removing suggestions on disliked songs, or keep those songs slightly too hard from being suggested for a shorter period. It can also generate another playlist of your 100 oldest songs under a certain accuracy, to make it easier getting your overall ranked accuracy up.
